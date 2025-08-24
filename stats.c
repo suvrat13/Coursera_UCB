@@ -9,13 +9,11 @@
  *
  *****************************************************************************/
 /**
- * @file <Add File Name> 
- * @brief <Add Brief Description Here >
+ * @file stats.c 
  *
- * <Add Extended Description Here>
  *
- * @author <Add FirsName LastName>
- * @date <Add date >
+ * @author Suvrat Ramasubramanian
+ * @date 08/24/2025
  *
  */
 
@@ -38,6 +36,45 @@ void main() {
   /* Other Variable Declarations Go Here */
   /* Statistics and Printing Functions Go Here */
 
+  print_statistics(test, SIZE);
 }
 
 /* Add other Implementation File Code Here */
+void print_statistics(unsigned char test[], unsigned int length){
+
+  return;
+}
+
+void print_array(unsigned char test[], unsigned int length){
+
+  return;
+}
+
+unsigned char find_mean(unsigned char test[], unsigned int length){
+
+  return 0;
+}
+
+unsigned char find_median(unsigned char test[], unsigned int length){
+
+  return 0;
+}
+
+
+unsigned char find_maximum(unsigned char test[], unsigned int length){
+
+  return 0;
+
+}
+
+unsigned char find_minimum(unsigned char test[], unsigned int length){
+
+  return 0;
+
+}
+
+void sort_array(unsigned char test[], unsigned int length){
+
+  return;
+
+}
